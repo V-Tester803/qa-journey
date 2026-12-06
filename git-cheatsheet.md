@@ -12,7 +12,7 @@
 ## Git commands
 - `git status`: shows changes made since the last time you saved to Github
 - `git diff`: ... shows what extacly has change line by line 
-- `git add .`: ... gets every chsnge ready
+- `git add .`: ... gets all my changes ready to commit
 - `git commit -m "message"`: ... save the changes with a note 
 - `git push`: ... sends the changes to github
 - `git log --oneline`: ... shows history with one line of each save you have made 
